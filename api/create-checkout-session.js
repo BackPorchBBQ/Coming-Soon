@@ -29,7 +29,6 @@ export default async function handler(req, res) {
     const params = new URLSearchParams();
 
     params.append("mode", "payment");
-    params.append("payment_method_types[0]", "card");
     params.append("line_items[0][price]", priceId);
     params.append("line_items[0][quantity]", String(quantity));
     params.append("customer_creation", "always");
